@@ -1,0 +1,22 @@
+[
+    {
+        "title": "Sample Smartphone A",
+        "price": "₹69,999",
+        "rating": "4.5 out of 5 stars",
+        "url": "https://www.amazon.in/sample-phone-a",
+        "reviews": [
+            "Great battery life and amazing camera.",
+            "The display is stunning, but it heats up slightly."
+        ]
+    },
+    {
+        "title": "Sample Smartphone B",
+        "price": "₹54,999",
+        "rating": "4.2 out of 5 stars",
+        "url": "https://www.amazon.in/sample-phone-b",
+        "reviews": [
+            "Decent phone for the price, but the software is buggy.",
+            "Average camera, not recommended for gaming."
+        ]
+    }
+]

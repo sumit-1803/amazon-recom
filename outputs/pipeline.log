@@ -1,0 +1,71 @@
+2026-04-03 10:46:47,809 - Main - INFO - Starting Recommendation Pipeline...
+2026-04-03 10:46:53,895 - src.scraper - INFO - Starting scrape for search term: smartphone
+2026-04-03 11:21:53,029 - urllib3.connectionpool - WARNING - Retrying (Retry(total=2, connect=None, read=None, redirect=None, status=None)) after connection broken by 'ConnectionResetError(10054, 'An existing connection was forcibly closed by the remote host', None, 10054, None)': /session/27a7992efd6e695350ce88c96049ac16
+2026-04-03 11:21:57,132 - urllib3.connectionpool - WARNING - Retrying (Retry(total=1, connect=None, read=None, redirect=None, status=None)) after connection broken by 'NewConnectionError('<urllib3.connection.HTTPConnection object at 0x0000025A23EA1DC0>: Failed to establish a new connection: [WinError 10061] No connection could be made because the target machine actively refused it')': /session/27a7992efd6e695350ce88c96049ac16
+2026-04-03 11:22:01,261 - urllib3.connectionpool - WARNING - Retrying (Retry(total=0, connect=None, read=None, redirect=None, status=None)) after connection broken by 'NewConnectionError('<urllib3.connection.HTTPConnection object at 0x0000025A23EA24E0>: Failed to establish a new connection: [WinError 10061] No connection could be made because the target machine actively refused it')': /session/27a7992efd6e695350ce88c96049ac16
+2026-04-03 11:23:07,516 - Main - INFO - Starting Recommendation Pipeline...
+2026-04-03 11:23:10,293 - src.scraper - INFO - Starting scrape for: 'smartphone' (target: 5 products)
+2026-04-03 11:23:22,575 - src.scraper - INFO - Found 22 items on page (scroll 1/5)
+2026-04-03 11:23:22,963 - src.scraper - WARNING - No new products found. Stopping scroll early.
+2026-04-03 11:23:22,963 - src.scraper - INFO - Scrape complete. Collected 0 products.
+2026-04-03 11:23:25,302 - Main - ERROR - No products found. Exiting.
+2026-04-03 12:03:49,730 - Main - INFO - Starting Recommendation Pipeline...
+2026-04-03 12:03:52,142 - src.scraper - INFO - Starting scrape for: 'smartphone' (target: 5 products)
+2026-04-03 12:04:04,185 - src.scraper - INFO - Found 22 items on page (scroll 1/5)
+2026-04-03 12:04:04,323 - src.scraper - INFO -   [+] Scraped: REDMI Note 15 Pro+ 5G (Mirage Blue, 8GB + 256GB) | 200MasterPixel OIS ...
+2026-04-03 12:04:04,433 - src.scraper - INFO -   [+] Scraped: realme 15 Pro 5G Smartphone 8+256GB,4K 60FPS,144Hz HyperGlow 4D Curve ...
+2026-04-03 12:04:04,535 - src.scraper - INFO -   [+] Scraped: iQOO Z11x 5G (Prismatic Green, 6GB RAM, 128 GB Storage) | Dimensity 74...
+2026-04-03 12:04:04,638 - src.scraper - INFO -   [+] Scraped: Samsung Galaxy M07 Mobile (Black, 4GB RAM, 64GB Storage) | MediaTek He...
+2026-04-03 12:04:04,743 - src.scraper - INFO -   [+] Scraped: Redmi A4 5G (Sparkle Purple, 4GB RAM, 128GB Storage) | Segment Largest...
+2026-04-03 12:04:04,744 - src.scraper - INFO - Scrape complete. Collected 5 products.
+2026-04-03 12:04:09,301 - src.review_fetcher - INFO - Fetching reviews for product: https://www.amazon.in/dp/B0GF24NJHN
+2026-04-03 12:04:22,382 - src.review_fetcher - INFO - Fetched review 1
+2026-04-03 12:04:22,909 - src.review_fetcher - INFO - Fetched review 2
+2026-04-03 12:04:23,653 - src.review_fetcher - INFO - Fetched review 3
+2026-04-03 12:04:23,799 - src.review_fetcher - INFO - Fetched review 4
+2026-04-03 12:04:23,985 - src.review_fetcher - INFO - Fetched review 5
+2026-04-03 12:04:24,094 - src.review_fetcher - INFO - Fetched review 6
+2026-04-03 12:04:24,159 - src.review_fetcher - INFO - Fetched review 7
+2026-04-03 12:04:24,209 - src.review_fetcher - INFO - Fetched review 8
+2026-04-03 12:04:24,210 - src.review_fetcher - INFO - Fetching reviews for product: https://www.amazon.in/dp/B0GGJ3SBS7
+2026-04-03 12:04:33,153 - src.review_fetcher - WARNING - Review list container not found for https://www.amazon.in/dp/B0GGJ3SBS7
+2026-04-03 12:04:33,155 - src.review_fetcher - INFO - Fetching reviews for product: https://www.amazon.in/dp/B0GP7LM2LN
+2026-04-03 12:04:46,475 - src.review_fetcher - INFO - Fetched review 1
+2026-04-03 12:04:46,555 - src.review_fetcher - INFO - Fetched review 2
+2026-04-03 12:04:46,967 - src.review_fetcher - INFO - Fetched review 3
+2026-04-03 12:04:47,705 - src.review_fetcher - INFO - Fetched review 4
+2026-04-03 12:04:47,808 - src.review_fetcher - INFO - Fetched review 5
+2026-04-03 12:04:47,868 - src.review_fetcher - INFO - Fetched review 6
+2026-04-03 12:04:47,917 - src.review_fetcher - INFO - Fetched review 7
+2026-04-03 12:04:47,968 - src.review_fetcher - INFO - Fetched review 8
+2026-04-03 12:04:47,968 - src.review_fetcher - INFO - Fetching reviews for product: https://www.amazon.in/dp/B0FN7QTRPY
+2026-04-03 12:04:58,543 - src.review_fetcher - INFO - Fetched review 1
+2026-04-03 12:04:58,605 - src.review_fetcher - INFO - Fetched review 2
+2026-04-03 12:04:59,459 - src.review_fetcher - INFO - Fetched review 3
+2026-04-03 12:04:59,659 - src.review_fetcher - INFO - Fetched review 4
+2026-04-03 12:04:59,778 - src.review_fetcher - INFO - Fetched review 5
+2026-04-03 12:04:59,849 - src.review_fetcher - INFO - Fetched review 6
+2026-04-03 12:04:59,933 - src.review_fetcher - INFO - Fetched review 7
+2026-04-03 12:05:00,033 - src.review_fetcher - INFO - Fetched review 8
+2026-04-03 12:05:00,033 - src.review_fetcher - INFO - Fetching reviews for product: https://www.amazon.in/dp/B0DLW44CGS
+2026-04-03 12:05:12,266 - src.review_fetcher - INFO - Fetched review 1
+2026-04-03 12:05:12,320 - src.review_fetcher - INFO - Fetched review 2
+2026-04-03 12:05:12,369 - src.review_fetcher - INFO - Fetched review 3
+2026-04-03 12:05:12,915 - src.review_fetcher - INFO - Fetched review 4
+2026-04-03 12:05:13,010 - src.review_fetcher - INFO - Fetched review 5
+2026-04-03 12:05:13,062 - src.review_fetcher - INFO - Fetched review 6
+2026-04-03 12:05:13,114 - src.review_fetcher - INFO - Fetched review 7
+2026-04-03 12:05:13,213 - src.review_fetcher - INFO - Fetched review 8
+2026-04-03 12:05:15,770 - src.sentiment - INFO - Loading sentiment model: cardiffnlp/twitter-roberta-base-sentiment
+2026-04-03 12:05:36,980 - src.sentiment - INFO - Analyzing 8 reviews...
+2026-04-03 12:05:39,049 - src.sentiment - INFO - Average sentiment: Neg=0.12, Neu=0.03, Pos=0.85
+2026-04-03 12:05:39,050 - src.sentiment - WARNING - No reviews to analyze.
+2026-04-03 12:05:39,051 - src.sentiment - INFO - Analyzing 8 reviews...
+2026-04-03 12:05:39,932 - src.sentiment - INFO - Average sentiment: Neg=0.02, Neu=0.14, Pos=0.85
+2026-04-03 12:05:39,933 - src.sentiment - INFO - Analyzing 8 reviews...
+2026-04-03 12:05:41,013 - src.sentiment - INFO - Average sentiment: Neg=0.05, Neu=0.19, Pos=0.75
+2026-04-03 12:05:41,013 - src.sentiment - INFO - Analyzing 8 reviews...
+2026-04-03 12:05:42,022 - src.sentiment - INFO - Average sentiment: Neg=0.20, Neu=0.09, Pos=0.71
+2026-04-03 12:05:42,022 - src.recommender - INFO - Ranking 5 products...
+2026-04-03 12:05:42,023 - src.recommender - INFO - Ranking complete.
+2026-04-03 12:05:42,026 - src.recommender - INFO - Results saved to outputs/results.json

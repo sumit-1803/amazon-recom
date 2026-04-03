@@ -1,0 +1,8 @@
+selenium
+transformers
+torch
+scipy
+numpy
+pandas
+tqdm
+python-dotenv
