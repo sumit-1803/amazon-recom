@@ -4,6 +4,8 @@
 [![Python](https://img.shields.io/badge/python-3.8%2B-blue.svg)]()
 [![NLP](https://img.shields.io/badge/NLP-RoBERTa-orange.svg)]()
 
+
+📄 Research Paper: [[Google Drive / PDF Link]](https://drive.google.com/file/d/1BOw8_iPX_Tc5c6A-Zs7aTUczu46QpDi6/view?usp=sharing)
 ---
 
 ##  Overview
